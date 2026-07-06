@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Ragavi Krishnan 👋
 
-<!--
-**Ragavikrishnan/Ragavikrishnan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering student passionate about building scalable full-stack web applications and solving algorithmic problems.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.E. Computer Science Engineering (2023–2027)
+- 💻 Full Stack Developer (MERN Stack)
+- 🧩 Solved 340+ LeetCode problems
+- 🌱 Currently learning System Design and Backend Development
+- 🔍 Interested in Software Engineering and Web Development
+
+## 🛠 Tech Stack
+
+### Languages
+C • C++ • JavaScript • Java • Python
+
+### Frontend
+React.js • HTML • CSS • Bootstrap • Tailwind CSS
+
+### Backend
+Node.js • Express.js
+
+### Database
+MongoDB
+
+### Tools
+Git • GitHub • VS Code • Postman • Firebase
+
+## 📌 Featured Projects
+
+### 🛒 Service Billing System
+MERN stack application for managing customers, billing, invoice generation, and service history.
+
+### 🛍 E-Commerce Website
+Complete shopping platform with authentication, cart, orders, and admin features.
+
+### 🔐 Authentication System
+JWT authentication with email OTP verification and secure password hashing.
+
+### 🎬 Netflix Clone
+React + Firebase Authentication + TMDB API.
+
+## 📈 Coding Profiles
+
+LeetCode: (link)
+
+GitHub: (link)
+
+LinkedIn: (link)
+
+📫 Email:
+your@email.com
