@@ -61,6 +61,8 @@ A responsive weather application that fetches and displays real-time weather inf
 
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ragavikrishnan&icon=0&color=0)](https://visitcount.itsvg.in)
+## 💬 Favorite Quote
 
+> "First, solve the problem. Then, write the code."
+> — John Johnson
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
