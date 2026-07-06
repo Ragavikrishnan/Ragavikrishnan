@@ -1,5 +1,17 @@
 # 💫 About Me:
-My name is Ragavi Krishnan. I am a Computer Science Engineering student (2023–2027) passionate about software engineering and full-stack web development.<br><br>I primarily work with the MERN stack:<br>- Frontend: React.js, HTML, CSS, JavaScript, Tailwind CSS, Bootstrap<br>- Backend: Node.js, Express.js<br>- Database: MongoDB<br><br>I also have experience with C, C++, Java, Python, Git, GitHub, Firebase, REST APIs, JWT Authentication, and Postman.<br><br>I have solved 340+ LeetCode problems, which has strengthened my understanding of Data Structures and Algorithms.<br><br>Some of my notable projects include:<br>- Service Billing System (MERN Stack)<br>- E-Commerce Website (MERN Stack)<br>- Authentication System with JWT and Email OTP<br>- Netflix Clone using React, Firebase Authentication, and TMDB API<br>- Weather Application<br><br>I enjoy building scalable web applications, writing clean and maintainable code, and continuously learning new technologies.<br><br>I am currently focused on improving my backend development, system design fundamentals, and preparing for Software Engineering internship opportunities for the 2027 batch.<br><br>I prefer a clean, modern, and professional GitHub profile with subtle animations, technology icons, GitHub statistics, contribution graph, and clearly highlighted featured projects. Avoid excessive badges or flashy designs.
+# Hi 👋, I'm Ragavi Krishnan
+
+💻 **MERN Stack Full Stack Developer** passionate about building scalable web applications and solving complex problems.
+
+🎓 Computer Science Engineering Student (2023–2027)
+
+🧩 Solved **340+ LeetCode** problems, strengthening my Data Structures & Algorithms skills.
+
+🚀 Experienced with **React.js, Node.js, Express.js, MongoDB, JavaScript, C++, Java, Python, Firebase, REST APIs, JWT Authentication, Git, and GitHub.**
+
+🌱 Currently exploring **Backend Development, System Design, and Software Engineering.**
+
+📌 **Featured Projects:** Service Billing System • MERN E-Commerce Platform • JWT Authentication System • Netflix Clone • Weather Application
 
 
 ## 🌐 Socials:
