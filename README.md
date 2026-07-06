@@ -43,11 +43,8 @@ React + Firebase Authentication + TMDB API.
 
 ## 📈 Coding Profiles
 
-LeetCode: (link)
+LeetCode: https://leetcode.com/u/Ragavikrishnan/
 
-GitHub: (link)
+LinkedIn: http://www.linkedin.com/in/ragavi-krishnan
 
-LinkedIn: (link)
-
-📫 Email:
-your@email.com
+📫 Email: ragavikrishnan03@gmail.com
