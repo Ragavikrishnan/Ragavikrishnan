@@ -5,7 +5,7 @@
 
 🎓 Computer Science Engineering Student (2023–2027)
 
-🧩 Solved **340+ LeetCode** problems, strengthening my Data Structures & Algorithms skills.
+🧩 Solved **360+ LeetCode** problems, strengthening my Data Structures & Algorithms skills.
 
 🚀 Experienced with **React.js, Node.js, Express.js, MongoDB, JavaScript, C++, Java, Python, Firebase, REST APIs, JWT Authentication, Git, and GitHub.**
 
